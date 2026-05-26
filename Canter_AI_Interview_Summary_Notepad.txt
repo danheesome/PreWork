@@ -1,0 +1,386 @@
+Customer Interview Summary
+Primetics AI Pulse: Agri Customer Insights
+
+Customer Contact: Stephen Nolan
+Customer: Canter
+Date: 15 May 2026
+Duration: ~13 mins
+
+
+Overall Sentiment Toward AI
+
+Stephen's overall perception of AI is pragmatic, progressive, and efficiency-focused.
+
+Unlike the first interview, the sentiment here was less cautious and more operationally mature. AI is already being actively discussed within the business, with training, policy development, Microsoft Copilot licensing, and early agent-based thinking underway.
+
+Stephen's view is not that AI should be used for the sake of innovation, but that it should be applied where it creates practical, measurable efficiencies.
+
+The strongest theme was:
+
+"AI should reduce unnecessary interaction with software, especially repetitive mouse clicks and manual steps."
+
+The customer appears to be:
+- Actively engaged with AI
+- Focused on controlled, secure adoption
+- Interested in practical workflow efficiency
+- Likely capable of building some AI capability themselves if the data is accessible
+- More interested in APIs and data access than black box AI features
+
+
+AI Maturity Assessment Initial
+
+Category: Awareness
+Score: 5
+Notes: Strong understanding of AI, tooling, policy, agents, data and APIs
+
+Category: Adoption
+Score: 4
+Notes: Active use/planning around Microsoft Copilot, Copilot Pro, agents and training
+
+Category: Use Case Depth
+Score: 4
+Notes: Clear interest in agents, task automation, BI/reporting, data querying and workflow execution
+
+Category: Data Readiness
+Score: 4
+Notes: Strong focus on APIs, BI tooling, database access and data connectivity
+
+Category: Culture & Strategy
+Score: 4
+Notes: Leadership support, formal training, policy development and strategic direction
+
+Estimated Score: 21/25
+Maturity Level: Level 4 - Scaling
+
+
+Key Themes Identified
+
+1. AI Is Already a Strategic Topic Internally
+
+Canter has been discussing AI for a couple of years and has already taken practical steps, including:
+- AI primers and training
+- Company-wide awareness activity
+- Development and revision of an AI policy
+- Microsoft Copilot adoption
+- Copilot Pro licensing
+- Exploration of Copilot agents
+- Consideration of controlled AI environments
+
+This suggests they are beyond early curiosity and are moving into structured adoption.
+
+Insight:
+This customer is likely to be more advanced than many others. They may not need Primetics to introduce basic AI capability, but they may value:
+- Better data access
+- Cleaner APIs
+- Integration capability
+- Workflow automation hooks
+- Product features that remove manual effort
+
+Product Implication:
+For advanced customers, Primetics may need to focus less on generic AI features and more on making its systems AI-ready through:
+- APIs
+- Data accessibility
+- Structured data models
+- Automation endpoints
+- Permissions and audit controls
+
+
+2. Strong Focus on Practical Efficiency, Not AI for AI's Sake
+
+Stephen was clear that the business is not looking to build tools simply because AI is fashionable. The focus is on small, practical efficiencies that staff can adopt organically.
+
+Examples discussed included:
+- Prompt libraries
+- Draft generation
+- Dictation
+- Personal productivity gains
+- BI/reporting improvements
+- Staff building their own efficiencies
+
+Insight:
+This customer values incremental, usable improvements over large speculative AI projects.
+
+Product Implication:
+Primetics should consider starting with tightly scoped AI-enabled features rather than broad, ambitious product concepts.
+
+Good examples:
+- Reduce clicks
+- Automate this one task
+- Generate this report
+- Find this record
+- Complete this workflow with approval
+
+
+3. Major Opportunity: Reducing Mouse Clicks and Manual System Interaction
+
+This was the strongest product theme in the interview.
+
+Stephen said that if AI were introduced into software, he would want it to help users interact with the software less.
+
+The concept was not just about answering questions, but completing actions through natural language or agent-driven workflows.
+
+Potential Use Cases:
+- Ship this order
+- Find this sales order
+- Process this return
+- Create/update this record
+- Trigger this workflow
+- Guide new staff through a task
+- Complete a common process with human approval
+
+Insight:
+This points toward an AI operations assistant or task agent within Generation/Petal.
+
+The value is not only insight generation, but action execution.
+
+Product Implication:
+A high-value direction could be an AI Workflow Assistant:
+An assistant that understands user intent, interacts with system APIs, completes repetitive tasks, and presents the user with confirmation steps before committing actions.
+
+This would align strongly with Stephen's vision of:
+- Task-specific agents
+- Human checks
+- API-driven workflows
+- Reduced software friction
+
+
+4. Returns Processing Was Seen as a Good Candidate
+
+When the example of returns season was raised, Stephen responded positively.
+
+The pain point is:
+- High admin load
+- Many clicks
+- Processing steps done for the sake of doing things
+- Repetitive workflow activity
+
+Potential Product Concept:
+AI-Assisted Returns Processor
+
+A feature that could:
+- Identify the original order
+- Match related movement records
+- Suggest return processing steps
+- Pre-fill required fields
+- Route exceptions to a user
+- Ask for approval before finalising
+
+Insight:
+Returns may be a strong pilot candidate because it is:
+- Repetitive
+- Process-heavy
+- Seasonally painful
+- Data-driven
+- Suitable for human-in-the-loop automation
+
+
+5. APIs and Data Access Are Critical
+
+Stephen repeatedly came back to the importance of APIs and access to data.
+
+His view was essentially:
+
+"If we can access the data properly, we can do a lot ourselves."
+
+This is especially relevant because Canter already uses or is exploring tools such as:
+- Microsoft Copilot
+- Copilot agents
+- BI tools
+- ThoughtSpot
+- Mode
+- Connected database tools
+- API-driven platforms
+
+Insight:
+Some customers may not want Primetics to fully own the AI experience. Instead, they may want Primetics to expose clean, structured, secure data so they can use their own AI and analytics stack.
+
+Product Implication:
+Primetics could consider two AI-enablement paths:
+
+Customer Type: Less mature customers
+Likely Need: Primetics-provided AI features and guided insights
+
+Customer Type: More mature customers
+Likely Need: APIs, data access, integrations, AI-ready data structures
+
+This is an important segmentation point for the wider project.
+
+
+6. Natural Language Data Querying Is Useful, But May Not Be Differentiated
+
+The idea of asking questions of Petal data in plain English was discussed.
+
+Stephen acknowledged the value but also pointed out that tools already exist for this, including:
+- ThoughtSpot
+- Mode
+- Copilot connected to databases
+- MCP-style connectivity
+- BI tools with natural language querying
+
+Insight:
+This is still valuable, but possibly less compelling for mature customers who already have analytics infrastructure.
+
+Product Implication:
+For more advanced customers, Primetics should avoid building a generic reporting AI that duplicates existing BI tools unless it offers something uniquely tied to domain workflows.
+
+Better options may be:
+- Make Petal/Generation data easier to connect
+- Provide clean semantic data models
+- Offer curated datasets
+- Support AI-ready APIs
+- Provide domain-specific prompts or templates
+- Embed insights only where they directly drive workflow action
+
+
+7. Data Organisation Matters More Than the AI Layer
+
+When discussing predictive field/quality insights, Stephen's key point was that the end result is useful, but only if the underlying data is organised and related properly.
+
+He suggested that the main value may be in making the data available in a structure that supports customers asking those questions themselves.
+
+Insight:
+Predictive AI opportunities depend heavily on:
+- Data quality
+- Data relationships
+- Consistency
+- Accessibility
+- Integration with external datasets such as weather
+
+Product Implication:
+Before building advanced AI recommendations, Primetics may need to assess whether its data structure can support:
+- Field-level analysis
+- Multi-year comparisons
+- Weather/location enrichment
+- Yield/quality relationships
+- Variety/planting/output relationships
+
+This strengthens the case for an AI-readiness data layer as a foundational product opportunity.
+
+
+Product Ideas Identified
+
+High Potential Ideas
+
+1. AI Workflow Assistant / Task Agent
+- Reduce mouse clicks
+- Execute common tasks via natural language
+- Use APIs to complete workflows
+- Include approval checkpoints
+- Support experienced and new users
+
+2. AI-Assisted Returns Processing
+- Match returned goods to original orders/movements
+- Suggest processing steps
+- Pre-fill information
+- Reduce seasonal admin burden
+- Route exceptions for human review
+
+3. API-Driven AI Enablement Layer
+- Expose clean data and workflow endpoints
+- Allow customers to connect their own Copilot/BI/agent tools
+- Support mature customers with their own AI strategy
+- Position Primetics as AI-ready rather than only AI-feature-led
+
+4. AI-Ready Data Model / Semantic Layer
+- Organise data so customers can ask meaningful questions
+- Support BI tools and natural language querying
+- Improve accessibility of Petal/Generation data
+- Enable reporting, forecasting and future AI features
+
+5. Embedded Task-Specific Agents
+Rather than one large AI solution, create small agents that do individual tasks well, such as:
+- Processing a shipment
+- Finding order details
+- Producing a production update
+- Assisting with returns
+- Guiding a new user through a workflow
+
+
+Strategic Takeaways
+
+What This Customer Likely Wants:
+- Practical AI that saves time
+- Fewer clicks in existing systems
+- Automation of repetitive admin tasks
+- Human approval before key actions
+- Strong API access
+- Data that can connect to their own AI/BI tools
+- Incremental agents that perform specific tasks well
+
+What This Customer Is Less Likely to Need:
+- Basic education on AI
+- Generic AI chat features
+- A simple natural-language reporting tool if it duplicates existing BI capability
+- Overly broad AI product concepts without clear operational value
+- Fully Primetics-controlled AI where they cannot access or use the data themselves
+
+
+Key Quote Summary
+
+"How do we interact with it less?"
+
+This is the clearest summary of the interview. For this customer, the opportunity is not simply to add AI into the product, but to use AI to reduce friction, clicks, training burden, and repetitive manual processes.
+
+
+Comparison Against Interview 1
+
+Theme: General sentiment
+Interview 1 - Bethany: Cautious but open
+Interview 2 - Stephen: Progressive and practical
+
+Theme: AI maturity
+Interview 1 - Bethany: Exploring
+Interview 2 - Stephen: Scaling
+
+Theme: Main concern
+Interview 1 - Bethany: Authenticity, risk, human role
+Interview 2 - Stephen: Practical value, data structure, ROI
+
+Theme: Strongest opportunity
+Interview 1 - Bethany: Operational automation and data insights
+Interview 2 - Stephen: Workflow agents and API-driven automation
+
+Theme: Product preference
+Interview 1 - Bethany: Helpful AI inside workflows
+Interview 2 - Stephen: AI-ready systems, APIs, task automation
+
+Theme: Likely adoption style
+Interview 1 - Bethany: Needs reassurance and clear value
+Interview 2 - Stephen: Can move quickly if data and APIs support it
+
+
+Emerging Cross-Customer Themes So Far
+
+1. AI Should Support People, Not Replace Them
+
+Both interviews reinforced the importance of human oversight. Even the more mature customer expects approval points and controlled execution.
+
+2. Operational Efficiency Is a Stronger Theme Than Marketing AI
+
+Both customers showed greater interest in:
+- Admin reduction
+- Workflow automation
+- Data access
+- Decision support
+
+Than in:
+- AI-generated marketing
+- AI-generated customer communications
+
+3. Data Access and Data Quality Are Foundational
+
+The strongest future AI ideas depend on having:
+- Accessible data
+- Connected datasets
+- Clear relationships
+- APIs
+- Reliable reporting foundations
+
+4. Returns, Documents, Orders and Reporting Are Promising Pilot Areas
+
+The most practical near-term product candidates appear to be:
+- Returns processing
+- Document intake
+- Workflow automation
+- Natural language data querying
+- Production/order reporting support
